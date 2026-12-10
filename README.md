@@ -2,6 +2,8 @@
 
 # 2026 Campus MCM · Problem B
 
+**🏆 University-wide First Prize**
+
 **Molecular similarity graph · Activity cliffs · Candidate selection**
 
 A three-part Python workflow for analysing the competition dataset of molecular descriptors, bioactivity scores, and k-nearest-neighbour edges.
